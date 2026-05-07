@@ -1,0 +1,111 @@
+{
+  "date": "2026-05-07",
+  "day": "Thursday",
+  "prices": [
+    {
+      "product": "Volle melk",
+      "AH": 1.39,
+      "Jumbo": 1.39
+    },
+    {
+      "product": "Rode uien 1kg",
+      "AH": 1.25,
+      "Jumbo": 1.25
+    },
+    {
+      "product": "Trostomaten 1kg",
+      "AH": 2.7,
+      "Jumbo": 2.89
+    },
+    {
+      "product": "Komkommer 3 stuks",
+      "AH": 1.99,
+      "Jumbo": 1.99
+    },
+    {
+      "product": "Bospeen 500 gms",
+      "AH": 1.59,
+      "Jumbo": 1.59
+    },
+    {
+      "product": "Radijs 250 gms",
+      "AH": 1.09,
+      "Jumbo": 1.09
+    },
+    {
+      "product": "Vastkokende aardappelen 1kg",
+      "AH": 1.19,
+      "Jumbo": 1.19
+    },
+    {
+      "product": "Yoghurt 1kg",
+      "AH": 1.99,
+      "Jumbo": 2.15
+    },
+    {
+      "product": "Knoflook",
+      "AH": 1.39,
+      "Jumbo": 1.39
+    },
+    {
+      "product": "Gember",
+      "AH": 2.19,
+      "Jumbo": 2.19
+    },
+    {
+      "product": "Blauwe bessen",
+      "AH": 4.89,
+      "Jumbo": 4.89
+    },
+    {
+      "product": "Bananen",
+      "AH": 1.45,
+      "Jumbo": 1.99
+    },
+    {
+      "product": "Aardbeien",
+      "AH": null,
+      "Jumbo": 4.99
+    },
+    {
+      "product": "Avocado",
+      "AH": 1.39,
+      "Jumbo": 1.39
+    },
+    {
+      "product": "Courgette",
+      "AH": 1.09,
+      "Jumbo": 0.99
+    },
+    {
+      "product": "Mandarijnen",
+      "AH": 2.79,
+      "Jumbo": 2.79
+    },
+    {
+      "product": "Sjalotten 500 g",
+      "AH": 1.49,
+      "Jumbo": 1.99
+    },
+    {
+      "product": "Protein pudding chocoladesmaak",
+      "AH": 1.39,
+      "Jumbo": 1.49
+    },
+    {
+      "product": "Bloemkool Bio",
+      "AH": 3.49,
+      "Jumbo": 3.49
+    },
+    {
+      "product": "Broccoli",
+      "AH": 1.49,
+      "Jumbo": 1.89
+    },
+    {
+      "product": "Sperziebonen",
+      "AH": 2.39,
+      "Jumbo": 2.59
+    }
+  ]
+}

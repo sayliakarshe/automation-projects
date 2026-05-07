@@ -1,0 +1,78 @@
+{
+  "AH": [
+    {
+      "product": "Vastkokende aardappelen 1kg",
+      "price": 1.19
+    },
+    {
+      "product": "Rode uien 1kg",
+      "price": 1.25
+    },
+    {
+      "product": "Volle melk",
+      "price": 1.39
+    },
+    {
+      "product": "Knoflook",
+      "price": 1.39
+    },
+    {
+      "product": "Avocado",
+      "price": 1.39
+    },
+    {
+      "product": "Protein pudding chocoladesmaak",
+      "price": 1.39
+    },
+    {
+      "product": "Bananen",
+      "price": 1.45
+    },
+    {
+      "product": "Sjalotten 500 g",
+      "price": 1.49
+    },
+    {
+      "product": "Komkommer 3 stuks",
+      "price": 1.99
+    },
+    {
+      "product": "Yoghurt 1kg",
+      "price": 1.99
+    },
+    {
+      "product": "Gember",
+      "price": 2.19
+    },
+    {
+      "product": "Trostomaten 1kg",
+      "price": 2.7
+    },
+    {
+      "product": "Mandarijnen",
+      "price": 2.79
+    },
+    {
+      "product": "Aardbeien",
+      "price": 2.99
+    },
+    {
+      "product": "Blauwe bessen",
+      "price": 4.89
+    }
+  ],
+  "Jumbo": [
+    {
+      "product": "Courgette",
+      "price": 0.99
+    },
+    {
+      "product": "Radijs 250 gms",
+      "price": 1.09
+    },
+    {
+      "product": "Bospeen 500 gms",
+      "price": 1.59
+    }
+  ]
+}

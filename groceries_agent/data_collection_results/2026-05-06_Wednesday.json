@@ -1,0 +1,46 @@
+{
+  "date": "2026-05-06",
+  "day": "Wednesday",
+  "prices": [
+    {
+      "product": "Volle melk",
+      "AH": 1.39,
+      "Jumbo": 1.39
+    },
+    {
+      "product": "Rode uien 1kg",
+      "AH": 1.25,
+      "Jumbo": 1.25
+    },
+    {
+      "product": "Trostomaten 1kg",
+      "AH": 2.7,
+      "Jumbo": 2.89
+    },
+    {
+      "product": "Komkommer 3 stuks",
+      "AH": 1.99,
+      "Jumbo": 1.99
+    },
+    {
+      "product": "Bospeen 500 gms",
+      "AH": 1.29,
+      "Jumbo": 1.59
+    },
+    {
+      "product": "Radijs 250 gms",
+      "AH": 2.19,
+      "Jumbo": 0.79
+    },
+    {
+      "product": "Vastkokende aardappelen 1kg",
+      "AH": 1.19,
+      "Jumbo": 1.19
+    },
+    {
+      "product": "Yoghurt 1kg",
+      "AH": 1.99,
+      "Jumbo": 2.15
+    }
+  ]
+}

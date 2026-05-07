@@ -1,0 +1,38 @@
+{
+  "AH": [
+    {
+      "product": "Vastkokende aardappelen 1kg",
+      "price": 1.19
+    },
+    {
+      "product": "Rode uien 1kg",
+      "price": 1.25
+    },
+    {
+      "product": "Bospeen 500 gms",
+      "price": 1.29
+    },
+    {
+      "product": "Volle melk",
+      "price": 1.39
+    },
+    {
+      "product": "Komkommer 3 stuks",
+      "price": 1.99
+    },
+    {
+      "product": "Yoghurt 1kg",
+      "price": 1.99
+    },
+    {
+      "product": "Trostomaten 1kg",
+      "price": 2.7
+    }
+  ],
+  "Jumbo": [
+    {
+      "product": "Radijs 250 gms",
+      "price": 0.79
+    }
+  ]
+}
