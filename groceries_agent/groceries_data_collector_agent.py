@@ -9,34 +9,63 @@ import re
 load_dotenv()
 
 SHOPPING_LIST = [
-    "Volle melk",
-    "Rode uien 1kg",
-    "Trostomaten 1kg",
-    "Komkommer 3 stuks",
-    "Bospeen 500 gms",
-    "Radijs 250 gms",
-    "Vastkokende aardappelen 1kg",
-    "Yoghurt 1kg",
-    "Knoflook",
-    "Gember",
-    "Blauwe bessen",
-    "Bananen 1.5kg",
-    "Aardbeien",
-    "Avocado",
-    "Courgette",
-    "Mandarijnen",
-    "Sjalotten 500 g",
-    "Protein pudding chocoladesmaak",
-    "Bloemkool Bio",
-    "Broccoli",
-    "Sperziebonen",
+  "Leffe Blond abdijbier 6-pack",
+  "Pur Natur Bio yoghurt",
+  "Sourcy Vitaminwater mango guave",
+  "Valle del sole Rode kidney bonen",
+  "Valle del sole Zwarte oogbonen",
+  "Zonnatura Amandeldrink ongezoet",
+  "Klapkrat",
+  "Plastic tasje(s)",
+  "Bezorgkosten",
+  "Petfles klein 0.15",
+  "Glazen flesje 0.10",
+  "Petfles 0.25",
+  "Alsjeblieft, gratis bezorging!",
+  "Avocado",
+  "Bananen tros",
+  "Biologisch Bladspinazie deelblokjes",
+  "Biologisch Buffelmozzarella 52+",
+  "Biologisch Gember",
+  "Biologisch Grasboter makkelijk smeerbaar ongezouten",
+  "Biologisch Slamelange rucola veldsla",
+  "Biologisch Tuinerwten",
+  "Biologisch Zonnebloemolie",
+  "Blauwe bessen",
+  "Bospeen",
+  "Finest Red Nederlandse trostomaten",
+  "Frambozen",
+  "Graffiti aubergine",
+  "Granaatappel",
+  "Hollands groentenpannetje",
+  "Ijsbergsla",
+  "Komkommer",
+  "Liefde & Passie Petit volkoren gesneden",
+  "Mandarijnen",
+  "Nederlandse aardbeien",
+  "Protein pudding chocoladesmaak",
+  "Rode uien",
+  "Roerbakgroente Mexicaans",
+  "Scharrel kipdijfilet",
+  "Terra Biologisch falafel tomaat basilicum",
+  "Terra Ongebrande walnoten",
+  "Vastkokende aardappelen",
+  "Veldsla",
+  "Verse scharreleieren M",
+  "Wereldse hapjes karaage kip",
+  "Dr. Oetker Big Americans pizza cheese onion",
+  "Iliada Kalamata extra vierge olijfolie",
+  "John West Tonijnstukken in water"
 ]
+
 
 DUTCH_ONLINE_SHOPS = [
     {"name": "Albert Heijn", "url": "https://www.ah.nl"},
     {"name": "Jumbo", "url": "https://www.jumbo.com/"},
     # {"name": "Picnic", "url": "https://www.picnic.app/nl"},
-    # {"name": "Aldi", "url": "https://www.aldi.nl"},
+    {"name": "Aldi", "url": "https://www.aldi.nl"},
+    {"name": "Lidl", "url": "https://www.lidl.nl"},
+     {"name": "Dirk", "url": "https://www.dirk.nl/"}
 ]
 
 items_formatted = "\n".join(f"- {item}" for item in SHOPPING_LIST)
@@ -123,7 +152,14 @@ def parse_prices(raw: str) -> list[dict]:
         for product, details in items.items():
             if product not in products:
                 products[product] = {"product": product}
-            products[product][short] = details.get("price")
+            products[product][short] = {
+                "product_name": details.get("product_name"),
+                "price": details.get("price"),
+                "unit": details.get("unit"),
+                "price_per_unit": details.get("price_per_unit"),
+                "available": details.get("available"),
+                "offer": details.get("offer"),
+            }
 
     return list(products.values())
 

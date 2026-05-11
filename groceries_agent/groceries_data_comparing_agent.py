@@ -17,7 +17,11 @@ def build_store_lists(prices: list[dict]) -> dict[str, list[dict]]:
 
     for item in prices:
         product = item["product"]
-        store_prices = {k: v for k, v in item.items() if k != "product" and v is not None}
+        store_prices = {
+            k: v["price"]
+            for k, v in item.items()
+            if k != "product" and isinstance(v, dict) and v.get("price") is not None
+        }
         if not store_prices:
             continue
 
