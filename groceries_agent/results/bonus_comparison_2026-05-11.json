@@ -1,0 +1,467 @@
+{
+  "date": "2026-05-11",
+  "common_products": [
+    {
+      "product": "Aardbeien",
+      "prices": {
+        "Dirk": {
+          "product_name": "1 de Beste Aardbeien",
+          "price": 2.69
+        },
+        "Jumbo": {
+          "product_name": "Frambozen of Hollandse aardbeien",
+          "price": 3.0
+        },
+        "ALDI": {
+          "product_name": "Hollandse aardbeien",
+          "price": 2.99
+        },
+        "Albert Heijn": {
+          "product_name": "AH Nederlandse aardbeien",
+          "price": 2.99
+        }
+      },
+      "best_deal": {
+        "store": "Dirk",
+        "price": 2.69
+      }
+    },
+    {
+      "product": "Witte asperges verpakt",
+      "prices": {
+        "Dirk": {
+          "product_name": "Witte asperges verpakt",
+          "price": 3.69
+        },
+        "Jumbo": {
+          "product_name": "Jumbo fijnproevers asperges geschild of witte asperges ongeschild",
+          "price": 4.99
+        },
+        "ALDI": {
+          "product_name": "Ongeschilde Nederlandse witte asperges",
+          "price": 3.99
+        }
+      },
+      "best_deal": {
+        "store": "Dirk",
+        "price": 3.69
+      }
+    },
+    {
+      "product": "Trostomaten",
+      "prices": {
+        "Dirk": {
+          "product_name": "Trostomaten los",
+          "price": 1.58
+        },
+        "Albert Heijn": {
+          "product_name": "AH Trostomaten",
+          "price": 0.49
+        }
+      },
+      "best_deal": {
+        "store": "Albert Heijn",
+        "price": 0.49
+      }
+    },
+    {
+      "product": "Bonduelle",
+      "prices": {
+        "Dirk": {
+          "product_name": "Bonduelle",
+          "price": 0.99
+        },
+        "Albert Heijn": {
+          "product_name": "Bonduelle conserven/diepvriesgroenten",
+          "price": 1.49
+        }
+      },
+      "best_deal": {
+        "store": "Dirk",
+        "price": 0.99
+      }
+    },
+    {
+      "product": "Aardappelen",
+      "prices": {
+        "Dirk": {
+          "product_name": "1 de Beste Aardappelen",
+          "price": 0.89
+        },
+        "ALDI": {
+          "product_name": "Vastkokende aardappelen",
+          "price": 1.99
+        }
+      },
+      "best_deal": {
+        "store": "Dirk",
+        "price": 0.89
+      }
+    },
+    {
+      "product": "Voordeel avocado",
+      "prices": {
+        "Dirk": {
+          "product_name": "Voordeel avocado",
+          "price": 2.49
+        },
+        "Albert Heijn": {
+          "product_name": "AH Avocado eetrijp (2 stuks)",
+          "price": 2.19
+        }
+      },
+      "best_deal": {
+        "store": "Albert Heijn",
+        "price": 2.19
+      }
+    },
+    {
+      "product": "Komkommer",
+      "prices": {
+        "Dirk": {
+          "product_name": "Komkommer",
+          "price": 0.69
+        },
+        "Albert Heijn": {
+          "product_name": "AH Biologisch komkommer",
+          "price": 1.25
+        }
+      },
+      "best_deal": {
+        "store": "Dirk",
+        "price": 0.69
+      }
+    },
+    {
+      "product": "Pitloze witte druiven",
+      "prices": {
+        "Dirk": {
+          "product_name": "1 de Beste Pitloze witte druiven",
+          "price": 1.69
+        },
+        "ALDI": {
+          "product_name": "Pitloze witte druiven",
+          "price": 1.99
+        }
+      },
+      "best_deal": {
+        "store": "Dirk",
+        "price": 1.69
+      }
+    },
+    {
+      "product": "Pink Lady",
+      "prices": {
+        "Jumbo": {
+          "product_name": "Alle Pink Lady",
+          "price": 2.49
+        },
+        "ALDI": {
+          "product_name": "Pink Lady Appels",
+          "price": 1.99
+        }
+      },
+      "best_deal": {
+        "store": "ALDI",
+        "price": 1.99
+      }
+    }
+  ],
+  "unique_products": [
+    {
+      "store": "Dirk",
+      "product_name": "1 de Beste Roerbakgroente",
+      "product_price": 1.49
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Bio+ Biologische courgette",
+      "product_price": 0.79
+    },
+    {
+      "store": "Dirk",
+      "product_name": "1 de Beste Elstar",
+      "product_price": 1.99
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Perziken",
+      "product_price": 3.49
+    },
+    {
+      "store": "Dirk",
+      "product_name": "1 de Beste Mini cherry trostomaten",
+      "product_price": 1.99
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Gember los",
+      "product_price": 4.98
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Pijnboompitten",
+      "product_price": 3.69
+    },
+    {
+      "store": "Dirk",
+      "product_name": "De Vleeschmeesters Gemarineerde lapjes",
+      "product_price": 2.99
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Vleeschmeesters Actie runderhamburger mager 2 st.",
+      "product_price": 2.99
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Vivera kipsticks, Gouda kaasschnitzels of döner kebab",
+      "product_price": 1.79
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Vleeschmeesters Actie kipfilet 3 stuks",
+      "product_price": 6.47
+    },
+    {
+      "store": "Dirk",
+      "product_name": "Vleeschmeesters Actie schouderkarbonade 5 stuks",
+      "product_price": 5.99
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Oreo koek",
+      "product_price": 1.0
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Conimex kroepoek",
+      "product_price": 1.0
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Calvé sauzen",
+      "product_price": 1.0
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Combikorting fruit",
+      "product_price": 2.25
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Jumbo roerbakmixen",
+      "product_price": 1.75
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Alle De Vegetarische Slager vleesvervangers",
+      "product_price": 2.75
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "XXL schnitzels",
+      "product_price": 2.5
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "BBQ",
+      "product_price": 2.5
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Zalmfilet",
+      "product_price": 6.5
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Alle Melkunie Breaker",
+      "product_price": 1.25
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Danio kwark",
+      "product_price": 2.0
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Arla Skyr",
+      "product_price": 1.25
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Alle Jumbo carpaccio",
+      "product_price": 3.0
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Brood en toast salades",
+      "product_price": 2.0
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Unox knaks",
+      "product_price": 2.5
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Calvé Pindakaas",
+      "product_price": 2.5
+    },
+    {
+      "store": "Jumbo",
+      "product_name": "Lay's Max, Hamka's, Doritos, Bugles of Cheetos",
+      "product_price": 2.0
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Romatomaten",
+      "product_price": 1.49
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Blauwe bessen",
+      "product_price": 3.99
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Broccoliroosjes",
+      "product_price": 1.79
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Snackwortels",
+      "product_price": 0.69
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Speklappen",
+      "product_price": 6.99
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Saucijzen",
+      "product_price": 1.49
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Gemengd gehakt",
+      "product_price": 6.99
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Scharrelkipdijfilet",
+      "product_price": 3.99
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Kipburgers",
+      "product_price": 1.59
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Vegan nuggets",
+      "product_price": 1.59
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Yorkham",
+      "product_price": 2.39
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Ovengebakken kipfilet",
+      "product_price": 1.89
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Goudse kaas 48+ jong of jong belegen",
+      "product_price": 3.29
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Goudse kaas 48+ belegen of extra belegen",
+      "product_price": 3.79
+    },
+    {
+      "store": "ALDI",
+      "product_name": "Gouda kaasplakken",
+      "product_price": 3.49
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Kleinverpakkingen groentegemak",
+      "product_price": 1.25
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Snoepgroente tomaat/komkommer",
+      "product_price": 2.25
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Broccoli",
+      "product_price": 1.09
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "Heinz basistomaten-producten",
+      "product_price": 0.99
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Gekruide aardappeltjes",
+      "product_price": 0.99
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Snoepgroente (175-250 gram)",
+      "product_price": 1.67
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Saladeverrijkers",
+      "product_price": 2.0
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Mango",
+      "product_price": 1.25
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "CoolBest FruitDrink",
+      "product_price": 1.5
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Verse ananas/mix fruit",
+      "product_price": 2.0
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Conference peren",
+      "product_price": 1.69
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Quiches en pies",
+      "product_price": 3.0
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Bladerdeeg op rol",
+      "product_price": 0.99
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Salade erbij",
+      "product_price": 3.5
+    },
+    {
+      "store": "Albert Heijn",
+      "product_name": "AH Verse pinsa's",
+      "product_price": 5.0
+    }
+  ]
+}
