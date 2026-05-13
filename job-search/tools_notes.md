@@ -54,6 +54,53 @@ Node.js (JavaScript/CommonJS) — primary runtime (.nvmrc present)
 - Cron jobs on an EC2 server managed via Terraform
 - MongoDB as the primary data store
 
+## Agents
+
+### Languages & Runtime
+
+- JavaScript (Node.js) — ES modules (`"type": "module"`), Node v25.1.0
+
+### AI / LLM
+
+| Tool | Purpose |
+| --- | --- |
+| OpenAI SDK (`openai`) | Direct API calls to OpenAI models |
+| LangChain (`langchain`, `@langchain/openai`) | Agent orchestration and chaining LLM calls |
+
+### External Services / APIs
+
+| Tool | Purpose |
+| --- | --- |
+| Unipile Node SDK (`unipile-node-sdk`) | LinkedIn messaging integration (reading/sending LinkedIn conversations) |
+| MongoDB / Mongoose (`mongoose`) | Database for storing conversation and user data |
+
+### CLI
+
+- Commander (`commander`) — building the command-line interface for the engagement agent
+
+### Testing
+
+| Tool | Purpose |
+| --- | --- |
+| Vitest (`vitest`) | Unit test framework |
+| `mongodb-memory-server` | In-memory MongoDB for integration tests without a real database |
+
+### Code Quality
+
+- ESLint (`eslint`, `@eslint/js`, `typescript-eslint`) — linting
+- Prettier (`prettier`) — code formatting
+
+### DevOps / CI
+
+- GitHub Actions — CI pipeline that runs on every push: installs deps, checks formatting, runs lint, and runs tests
+
+### Utilities
+
+- `dotenv` — environment variable management (API keys, DB URIs)
+- `node-fetch` — HTTP requests
+
+In summary: a Node.js AI agent project that uses LangChain + OpenAI for agent logic, Unipile to interact with LinkedIn, MongoDB for persistence, and Vitest + GitHub Actions for testing and CI.
+
 ## AI-Agent
 
 ### Languages & Runtimes
@@ -357,3 +404,55 @@ Five purpose-built agents, each with scoped tools:
 - Git — source control for the pipeline code and scripts
 
 In short: a Claude Code + Higgsfield CLI stack where Claude handles planning/orchestration and Higgsfield handles AI generation, glued together with jq/curl shell scripts and finished in a traditional NLE.
+
+## Machine-Learning
+
+### Machine-Learning: Languages & Runtime
+
+Python 3 — primary language across all sub-projects, notebooks in Jupyter (.ipynb)
+
+### Machine-Learning: Core ML & NLP Libraries
+
+| Category | Tools |
+| --- | --- |
+| Topic Modeling | top2vec, gensim, BERTopic |
+| NLP / Text Processing | spaCy (en_core_web_sm, en_core_web_lg), NLTK, cleantext, langdetect |
+| Embeddings & Transformers | sentence-transformers, transformers (HuggingFace), torch (PyTorch) |
+| ML / Classification | scikit-learn |
+
+### Machine-Learning: RAG (Retrieval-Augmented Generation) Stack
+
+| Category | Tools |
+| --- | --- |
+| LLM API | openai (OpenAI API v1.59) |
+| Orchestration | langchain, langchain-community, langchain-experimental |
+| Vector Store | faiss-cpu |
+| Tokenization | tiktoken |
+
+### Machine-Learning: Data & Clustering
+
+| Category | Tools |
+| --- | --- |
+| Data Processing | pandas, numpy, openpyxl |
+| Clustering | hdbscan, umap-learn |
+| Dimensionality Reduction | UMAP |
+
+### Machine-Learning: Utilities & Infrastructure
+
+| Category | Tools |
+| --- | --- |
+| Geo / Location | geonamescache, iso-639 |
+| Similarity | python-Levenshtein |
+| Database | SQLAlchemy |
+| Web Scraping | selenium |
+| Visualization | matplotlib, plotly |
+| Environment | python-dotenv, virtualenv |
+| Testing | pytest |
+| Notebooks | Jupyter (.ipynb) |
+
+### Machine-Learning: Key Architecture Patterns
+
+- Text cleaning & language filtering pipeline (spaCy, NLTK, langdetect)
+- Topic modeling progression: Top2Vec → Gensim → BERTopic
+- Semantic search with sentence-transformers + FAISS vector store
+- RAG system using OpenAI API + LangChain for retrieval-augmented generation
