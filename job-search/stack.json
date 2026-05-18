@@ -1,0 +1,202 @@
+{
+  "scraper": {
+    "language": "JavaScript (Node.js, CommonJS)",
+    "web_scraping": ["Playwright", "playwright-extra", "ScrapingBee", "Cheerio", "Puppeteer stealth plugins"],
+    "http": ["Axios", "axios-retry"],
+    "database": ["Mongoose (MongoDB)"],
+    "ai_llm": ["OpenAI SDK", "LangChain (@langchain/core, @langchain/openai)"],
+    "data": ["csv-parser", "json2csv", "promised-csv"],
+    "language_detection": ["cld", "tinyld"],
+    "validation": ["Zod"],
+    "cli": ["Commander"],
+    "crypto": ["md5"],
+    "cloud": {
+      "storage": "AWS S3 (@aws-sdk/client-s3)",
+      "serverless": "AWS Lambda",
+      "iac": "Terraform",
+      "ci_cd": "GitHub Actions"
+    },
+    "external_services": ["SendGrid", "Stripe", "Google APIs (googleapis)", "Slack", "LinkedIn"],
+    "dev_tools": ["Jest", "@shelf/jest-mongodb", "ESLint", "Prettier", "Handlebars", "dotenv"],
+    "patterns": [
+      "Queue-based scraping pipelines",
+      "AI agents for engagement/classification",
+      "Cron jobs on EC2 via Terraform",
+      "MongoDB as primary data store"
+    ]
+  },
+  "agents": {
+    "language": "JavaScript (Node.js, ES Modules)",
+    "runtime_version": "Node v25.1.0",
+    "ai_llm": {
+      "openai": "Direct API calls to OpenAI models",
+      "langchain": "Agent orchestration and chaining LLM calls"
+    },
+    "external_services": {
+      "unipile_node_sdk": "LinkedIn messaging integration",
+      "mongoose": "MongoDB for conversation and user data"
+    },
+    "cli": "Commander",
+    "testing": ["Vitest", "mongodb-memory-server"],
+    "code_quality": ["ESLint", "typescript-eslint", "Prettier"],
+    "ci_cd": "GitHub Actions"
+  },
+  "ai_agent": {
+    "language": "Python 3.13",
+    "ai_llm": {
+      "anthropic": "Claude API integration",
+      "openai": "GPT model access",
+      "langchain": "LLM orchestration",
+      "langchain_integrations": ["Anthropic", "OpenAI", "AWS Bedrock", "Google Gemini", "DeepSeek", "Ollama"],
+      "langsmith": "LLM tracing & observability",
+      "mem0ai": "Agent memory management"
+    },
+    "browser_automation": ["Playwright", "browser-use", "browser-use-sdk", "Xvfb"],
+    "database": {
+      "mongodb": "Document store (pymongo)",
+      "postgresql": "Relational DB (psycopg2)",
+      "qdrant": "Vector database",
+      "faiss": "Local vector similarity search",
+      "sqlalchemy": "ORM / DB abstraction",
+      "s3_boto3": "Cloud object storage"
+    },
+    "infrastructure": ["Docker", "uv", "deptry", "PyInstaller"],
+    "data_ml": ["pandas", "NumPy", "SciPy", "scikit-learn", "PyTorch", "tiktoken"],
+    "http": ["httpx", "aiohttp", "requests", "BeautifulSoup4"],
+    "patterns": [
+      "Multi-LLM architecture",
+      "Browser automation with AI (browser-use + Playwright)",
+      "Vector search for agent memory (Qdrant / FAISS)",
+      "Dockerized deployment with virtual display"
+    ]
+  },
+  "app_api": {
+    "language": "JavaScript (Node.js, CommonJS)",
+    "web_scraping": ["Playwright", "playwright-extra", "ScrapingBee", "Cheerio", "Puppeteer stealth plugins"],
+    "http": ["Axios", "axios-retry"],
+    "database": ["Mongoose (MongoDB)"],
+    "ai_llm": ["OpenAI SDK", "LangChain (@langchain/core, @langchain/openai)"],
+    "data": ["csv-parser", "json2csv", "promised-csv"],
+    "validation": ["Zod"],
+    "cli": ["Commander"],
+    "cloud": {
+      "storage": "AWS S3 (@aws-sdk/client-s3)",
+      "serverless": "AWS Lambda",
+      "iac": "Terraform",
+      "ci_cd": "GitHub Actions"
+    },
+    "external_services": ["SendGrid", "Stripe", "Google APIs (googleapis)", "Slack", "LinkedIn"],
+    "dev_tools": ["Jest", "@shelf/jest-mongodb", "ESLint", "Prettier", "Handlebars", "dotenv"],
+    "patterns": [
+      "Queue-based scraping pipelines",
+      "AI agents for engagement/classification",
+      "Cron jobs on EC2 via Terraform",
+      "MongoDB as primary data store"
+    ]
+  },
+  "app_frontend": {
+    "framework": "React 18",
+    "language": "JavaScript (JSX) + TypeScript (type checking only)",
+    "build_tool": "Vite 7",
+    "package_manager": "Yarn 1.x",
+    "runtime": "Node.js 22",
+    "ui_styling": ["MUI (Material UI) v5", "Emotion", "D3.js"],
+    "state_data": ["Redux", "Redux Thunk", "React Redux", "Axios"],
+    "forms_validation": ["Formik", "Yup"],
+    "auth_services": ["Firebase", "Stripe (@stripe/react-stripe-js)", "AWS S3 (react-aws-s3)"],
+    "routing": ["React Router DOM v6", "React Helmet", "React GA4"],
+    "testing": ["Vitest", "@testing-library/react", "jsdom"],
+    "code_quality": ["ESLint (react-app, sonarjs, jsx-a11y, react-hooks)", "Prettier"],
+    "deployment": {
+      "backend": "Heroku",
+      "frontend": "Netlify"
+    }
+  },
+  "browser_automation": {
+    "language": "JavaScript (Node.js, ES Modules)",
+    "automation": "Automa (JSON workflow definitions)",
+    "automation_targets": ["TripAdvisor", "Instagram", "voting sites"],
+    "dependencies": {
+      "axios": "HTTP requests",
+      "dotenv": "Environment variable management",
+      "firebase": "Firestore client",
+      "mongoose": "MongoDB ODM",
+      "csv-parser": "Reading CSV files",
+      "json2csv": "Converting JSON to CSV"
+    },
+    "dev_tools": ["Prettier", "Git / GitHub"],
+    "data_formats": ["JSON (Automa workflow configs)", "CSV (user lists)"]
+  },
+  "dmc_agent": {
+    "backend": {
+      "runtime": "Node.js",
+      "framework": "Express.js",
+      "ai": "OpenAI SDK (openai v5)",
+      "utilities": ["dotenv", "nodemon", "zlib", "fs", "path"]
+    },
+    "frontend": "Vanilla HTML / CSS / JS",
+    "ai_features": {
+      "models": ["GPT (chat concierge)", "gpt-5.4 (itinerary generation)"],
+      "tools": ["web_search_preview"],
+      "output": "Structured JSON via responses.parse (TravelItinerary schema)"
+    },
+    "infrastructure": {
+      "rate_limiting": "File-based daily usage limits (usage.json)",
+      "version_control": "Git / GitHub"
+    }
+  },
+  "content_generation": {
+    "orchestration": "Claude Code",
+    "generation_backend": "Higgsfield AI CLI (@higgsfield/cli)",
+    "subagents": {
+      "cataloguer": "Vision-analyzes brand assets, writes CATALOG.md",
+      "director": "Reads script + brand context, produces shot plan",
+      "cinematographer": "Converts shot plan to structured JSON specs",
+      "photographer": "Generates anchor stills (resolves BLOCKED shots)",
+      "downloader": "Polls Higgsfield jobs, downloads results"
+    },
+    "higgsfield_skills": [
+      "/higgsfield:generate",
+      "/higgsfield:product-photoshoot",
+      "/higgsfield:marketplace-cards",
+      "/higgsfield:soul"
+    ],
+    "ai_models": {
+      "kling_3": "Video with start-image/image support",
+      "seedance_2": "Landscape/environment video",
+      "nano_banana_2": "Reference still generation",
+      "gpt_image_2": "Product photoshoot backend"
+    },
+    "shell_tools": ["jq", "curl", "zsh"],
+    "video_editing": ["CapCut", "Adobe Premiere"]
+  },
+  "machine_learning": {
+    "language": "Python 3 + Jupyter notebooks",
+    "topic_modeling": ["top2vec", "gensim", "BERTopic"],
+    "nlp": ["spaCy (en_core_web_sm, en_core_web_lg)", "NLTK", "cleantext", "langdetect"],
+    "embeddings_transformers": ["sentence-transformers", "transformers (HuggingFace)", "torch (PyTorch)"],
+    "ml_classification": ["scikit-learn"],
+    "rag_stack": {
+      "llm": "OpenAI API (openai v1.59)",
+      "orchestration": ["langchain", "langchain-community", "langchain-experimental"],
+      "vector_store": "faiss-cpu",
+      "tokenization": "tiktoken"
+    },
+    "data_clustering": ["pandas", "numpy", "openpyxl", "hdbscan", "umap-learn"],
+    "utilities": {
+      "geo": ["geonamescache", "iso-639"],
+      "similarity": "python-Levenshtein",
+      "database": "SQLAlchemy",
+      "web_scraping": "selenium",
+      "visualization": ["matplotlib", "plotly"],
+      "environment": ["python-dotenv", "virtualenv"],
+      "testing": "pytest"
+    },
+    "patterns": [
+      "Text cleaning & language filtering pipeline",
+      "Topic modeling: Top2Vec → Gensim → BERTopic",
+      "Semantic search with sentence-transformers + FAISS",
+      "RAG with OpenAI API + LangChain"
+    ]
+  }
+}
